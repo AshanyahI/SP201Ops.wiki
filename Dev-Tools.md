@@ -24,8 +24,8 @@ echo $SHELL``
 
 This will display the path to the current shell. If it's Bash, it will typically be something like /bin/bash.
 
-5. What makes Bash scripting powerful and scriptable:
-****Bash scripting is powerful due to several factors:
+### 5. What makes Bash scripting powerful and scriptable:
+``Bash scripting is powerful due to several factors:``
 
 Syntax: Bash has a straightforward and human-readable syntax.
 Utilities: It leverages a variety of powerful command-line utilities.
