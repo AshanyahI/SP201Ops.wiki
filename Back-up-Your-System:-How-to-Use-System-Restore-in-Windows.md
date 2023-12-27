@@ -1,6 +1,6 @@
 Ashanyah Israel
 
-Article: 2626131[https://www.lifewire.com/how-to-use-system-restore-in-windows-2626131](How to Use System Restore in Windows)
+[How to Use System Restore in Windows](https://www.lifewire.com/how-to-use-system-restore-in-windows-2626131)
 
 SUMMARY: System restore is a fail safe for restoring the operating system to a previous state with all settings and files in tact. This will be handy in situations were you do not want to reinstall the whole operating system after playing in virtual machine and changing things around or for an easy fix to dealing with an error.
 
