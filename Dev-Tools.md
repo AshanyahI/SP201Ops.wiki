@@ -1,6 +1,8 @@
 # Ashanyah Israel
 12/27/23
 
+[What is Bash / Opensource](https://opensource.com/resources/what-bash)
+
 ## 1. What is Bash?
 Bash, short for "Bourne Again SHell," is a command processor that typically runs in a text window where the user types commands that cause actions. It is the default shell for many Linux and Unix-like operating systems. Bash is an open-source shell and part of the GNU Project.
 
