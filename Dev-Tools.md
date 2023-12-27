@@ -13,12 +13,14 @@ When a command is entered in Bash, it goes through a process to locate and execu
 Built-in commands: Bash checks if the command is a built-in shell command.
 Aliases: Bash checks for user-defined aliases.
 Directories in the PATH: Bash looks for the command in directories listed in the PATH environment variable, in order from left to right.
-4. Determining if your system is running Bash:
+### 4. Determining if your system is running Bash:
 __You can determine if your system is running Bash by opening a terminal and typing:
+***
 
-bash
+
+``bash
 Copy code
-echo $SHELL
+echo $SHELL``
 
 This will display the path to the current shell. If it's Bash, it will typically be something like /bin/bash.
 
