@@ -4,7 +4,7 @@ RELFECTION 1:
 ### __Article:
 
 ***
-[Pedagogu VS Androgogy In eLearning: Can You Tell The Difference?]
+[Pedagogy VS Androgogy In eLearning: Can You Tell The Difference?]
 (https://elearningindustry.com/pedagogy-vs-andragogy-in-elearning-can-you-tell-the-difference)
 
  
