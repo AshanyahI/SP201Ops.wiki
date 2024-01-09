@@ -1,5 +1,5 @@
-# __Ashanyah Israel
-# _1/8/2024
+# Ashanyah Israel
+# 1/8/2024
 
 
 ## Article:
