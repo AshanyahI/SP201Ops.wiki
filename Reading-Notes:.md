@@ -16,13 +16,14 @@ answer
 1. How do they compare to the skills mentioned in the article?
 answer
 : not sure how to compare
-Siting CHAT GPT AI
+
+### Cited CHAT GPT AI
 
 1. Why have security skills become more important in recent years for help desk technicians?
 
 In recent years, the increasing prevalence and sophistication of cybersecurity threats have underscored the critical importance of security skills for help desk technicians. As technology advances, organizations are more interconnected and reliant on digital systems, making them susceptible to various cyber threats such as malware, phishing, and ransomware. Help desk technicians, being the frontline support for IT-related issues, are now tasked not only with resolving technical problems but also with identifying and mitigating security risks. With the growing frequency of cyberattacks and the potential for significant data breaches, having security skills allows help desk technicians to proactively address vulnerabilities, implement preventive measures, and assist end-users in maintaining a secure computing environment.
 
-2. How do writing skills and critical thinking skills play a vital role in the work of help desk technicians?
+1.  How do writing skills and critical thinking skills play a vital role in the work of help desk technicians?
 
 Writing skills and critical thinking are integral components of a help desk technician's role. Effective written communication is essential for documenting technical issues, providing clear instructions to end-users, and maintaining a knowledge base for future reference. Help desk technicians often need to articulate complex technical concepts in a way that is easily understandable for non-technical users, emphasizing the need for concise and accurate written communication.
 
